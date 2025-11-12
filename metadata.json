@@ -1,0 +1,5 @@
+{
+  "name": "teXtu",
+  "description": "A simple and elegant web application to search for and discover books available on the Open Library and Internet Archive.",
+  "requestFramePermissions": []
+}
